@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumora — Gestión integral para centros de estética y belleza</title>
+  <meta name="description" content="Agenda, clientes, facturación e inventario en una app de escritorio 100% local. Recorrido visual del producto." />
+  <meta property="og:title" content="Lumora — Beauty Management Suite" />
+  <meta property="og:description" content="Software de gestión integral para centros de estética y belleza." />
+  <meta property="og:image" content="assets/screenshots/02-dashboard.png" />
+  <link rel="icon" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top"><img src="assets/icon.png" alt="Lumora" /> Lumora</a>
+      <nav class="nav-links">
+        <a href="#features">Funcionalidades</a>
+        <a href="#gallery">Capturas</a>
+        <a href="#usecases">Casos de uso</a>
+        <a href="#roadmap">Roadmap</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="https://github.com/svetoslav1999/Lumora-showcase" target="_blank" rel="noopener">Ver showcase</a>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <span class="badge">✦ Premium Beauty Edition · 100% local</span>
+      <h1>Gestión integral para centros de <span class="grad">estética y belleza</span></h1>
+      <p class="lead">Agenda, clientes, facturación, inventario y marketing en una aplicación de escritorio elegante que funciona 100 % en local. Tus datos nunca salen del ordenador.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#gallery">Ver el producto</a>
+        <a class="btn btn-ghost" href="#features">Funcionalidades</a>
+      </div>
+      <div class="hero-shot"><img src="assets/screenshots/02-dashboard.png" alt="Dashboard de Lumora" loading="lazy" /></div>
+      <p class="demo-note">Capturas reales con <strong>datos de demostración</strong>. Sin backend ni datos reales.</p>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="container">
+      <h2 class="section-title">Todo tu centro, en una sola app</h2>
+      <p class="section-sub">Elegante, rápida y privada — sin nube ni suscripciones.</p>
+      <div class="feat-grid">
+        <div class="feat"><span>📅</span><h3>Agenda</h3><p>Calendario día/semana/mes con drag &amp; drop y estados por color.</p></div>
+        <div class="feat"><span>💆</span><h3>Clientes (CRM)</h3><p>Ficha con timeline, gasto total y galería antes/después.</p></div>
+        <div class="feat"><span>🧾</span><h3>Facturación</h3><p>Facturas, tickets y presupuestos con export a PDF.</p></div>
+        <div class="feat"><span>📦</span><h3>Inventario</h3><p>Stock, mínimos y avisos de reposición.</p></div>
+        <div class="feat"><span>📣</span><h3>Marketing</h3><p>Campañas automáticas por WhatsApp o email.</p></div>
+        <div class="feat"><span>🔒</span><h3>100% local</h3><p>Tus datos no salen del equipo. Funciona offline.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="gallery">
+    <div class="container">
+      <h2 class="section-title">Recorrido visual</h2>
+      <p class="section-sub">Capturas reales · datos de demostración.</p>
+      <div class="gallery" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="usecases">
+    <div class="container">
+      <h2 class="section-title">Casos de uso</h2>
+      <div class="cards">
+        <div class="card"><h3>Centro de estética</h3><p>Agenda, clientes y facturación en una sola app.</p></div>
+        <div class="card"><h3>Peluquería · barbería</h3><p>Servicios, equipo e inventario bajo control.</p></div>
+        <div class="card"><h3>Profesional independiente</h3><p>Gestión completa sin depender de la nube.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="stack">
+    <div class="container narrow">
+      <h2 class="section-title">Tecnología (alto nivel)</h2>
+      <p class="section-sub">Aplicación de escritorio para Windows, con base de datos local embebida y diseño premium.</p>
+      <div class="chips"><span>App de escritorio</span><span>Base de datos local</span><span>100% offline</span><span>Diseño premium</span></div>
+      <pre class="arch">Usuario
+   ↓
+App de escritorio
+   ↓
+Base de datos local</pre>
+      <p class="muted">El detalle de implementación y la estructura interna se mantienen privados de forma intencionada.</p>
+    </div>
+  </section>
+
+  <section class="section" id="roadmap">
+    <div class="container narrow">
+      <h2 class="section-title">Roadmap</h2>
+      <ul class="roadmap">
+        <li>Sincronización opcional cifrada entre dispositivos</li>
+        <li>Reservas online para clientes</li>
+        <li>App móvil complementaria</li>
+        <li>Integración con pasarelas de pago</li>
+        <li>Plantillas de informes personalizables</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-inner">
+      <img src="assets/icon.png" alt="Lumora" class="footer-logo" />
+      <h2>¿Quieres ver Lumora en acción?</h2>
+      <p>El código fuente es privado. Esta demo muestra el producto sin exponer su implementación.</p>
+      <a class="btn btn-primary" href="https://github.com/svetoslav1999/Lumora-showcase" target="_blank" rel="noopener">Ver el showcase en GitHub</a>
+      <p class="copy">Lumora · Beauty Management Suite · © 2026</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" id="lbClose" aria-label="Cerrar">✕</button>
+    <img id="lbImg" src="" alt="" />
+    <p id="lbCaption"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
